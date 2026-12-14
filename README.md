@@ -26,7 +26,6 @@ If you only want to know where to start, read the [study path](#study-path) firs
 - [Books](#books)
 - [Blogs](#blogs)
 - [Practice](#practice)
-- [Podcasts](#podcasts)
 - [Video lectures](#video-lectures)
 - [Is this list enough?](#is-this-list-enough)
 
@@ -34,7 +33,7 @@ If you only want to know where to start, read the [study path](#study-path) firs
 
 The list below is long, and most of it is reference material. This is the order I'd actually work through it in.
 
-1. Install R and an editor (RStudio or Positron). Read the first few chapters of [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) to learn objects, vectors and functions.
+1. Install [R](https://cran.r-project.org/) and an editor, either [RStudio](https://posit.co/download/rstudio-desktop/) or [Positron](https://positron.posit.co/). Read the first few chapters of [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) to learn objects, vectors and functions.
 2. Work through [R for Data Science (2e)](https://r4ds.hadley.nz/) from start to finish and do the exercises. This covers importing, cleaning, transforming and plotting data.
 3. Pick up statistics alongside it with [Statistical Inference via Data Science](https://moderndive.com/) or [Learning Statistics with R](https://learningstatisticswithr.com/).
 4. Do small projects. [TidyTuesday](https://github.com/rfordatascience/tidytuesday) gives you a new dataset every week.
@@ -93,7 +92,6 @@ Keep the [Posit cheatsheets](https://posit.co/resources/cheatsheets/) open while
 - [r-color-palettes](https://github.com/EmilHvitfeldt/r-color-palettes) - Most color palettes available in R packages, in one place. Emil Hvitfeldt.
 - [Coolors](https://coolors.co/) - Palette generator with a contrast checker.
 - [Color Hex](https://www.color-hex.com/) - Look up hex color codes.
-- [Chart suggestions](https://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf) - One-page PDF for picking a chart type. Andrew Abela.
 - [The Data Visualization Catalogue](https://datavizcatalogue.com/index.html) - What each chart type is for. Severino Ribecca.
 - [The Graphic Continuum](https://www.informationisbeautifulawards.com/showcase/611-the-graphic-continuum) - Poster of chart types grouped by purpose. Jonathan Schwabish and Severino Ribecca.
 
@@ -110,7 +108,7 @@ Keep the [Posit cheatsheets](https://posit.co/resources/cheatsheets/) open while
 - [An introduction to choropleth maps in R](https://rstudio-pubs-static.s3.amazonaws.com/324400_69a673183ba449e9af4011b1eeb456b9.html) - Henry Cann.
 - [Map plots created with R and ggmap](https://www.littlemissdata.com/blog/maps) - Laura Ellis.
 - [Plot spatial data and shapefiles in R](https://www.youtube.com/watch?v=uZtto0cYjZM) - Video from the "math et al" channel.
-- See also [Geocomputation with R](https://geocompr.robinlovelace.net/) under Books.
+- See also [Geocomputation with R](https://r.geocompx.org/) under Books.
 
 ### Shiny
 
@@ -137,19 +135,19 @@ Keep the [Posit cheatsheets](https://posit.co/resources/cheatsheets/) open while
 
 All of these can be read online for free unless marked (paid).
 
-Beginner
+#### Beginner
 
 - [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) - Garrett Grolemund.
 - [R for Data Science (2e)](https://r4ds.hadley.nz/) - Import, tidy, transform, visualize and model data. The [first edition](https://r4ds.had.co.nz/) has [community exercise solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Hadley Wickham, Mine Çetinkaya-Rundel and Garrett Grolemund.
 - [A Sufficient Introduction to R](https://dereksonderegger.github.io/570L/) - Written for people who have never programmed. Derek L. Sonderegger.
 - [An Introduction to R](https://intro2r.com/) - Alex Douglas, Deon Roos, Francesca Mancini, Ana Couto and David Lusseau.
 - [An Introduction to R (R Core)](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf) - The official manual. Dry, but accurate. Bill Venables, David M. Smith and the R Core Team.
-- [R Programming for Data Science](https://leanpub.com/rprogramming) - Material from the Johns Hopkins Data Science Specialization. Pay what you want. Roger D. Peng.
+- [R Programming for Data Science](https://bookdown.org/rdpeng/rprogdatascience/) - Material from the Johns Hopkins Data Science Specialization. Roger D. Peng.
 - [Modern R with the tidyverse](https://b-rodrigues.github.io/modern_R/) - Fast route for people who already know another language. Bruno Rodrigues.
 - [R Cookbook (2e)](https://rc2e.com/index.html) - Short recipes for specific problems. James (JD) Long and Paul Teetor.
 - [Introduction to R and spatial data with raster and terra](https://rspatial.org/intr/index.html) - A short general introduction to the language. Robert Hijmans.
 
-Statistics and modelling
+#### Statistics and modelling
 
 - [Statistical Inference via Data Science](https://moderndive.com/) - Introductory statistics taught through R and the tidyverse. Chester Ismay and Albert Y. Kim.
 - [Learning Statistics with R](https://learningstatisticswithr.com/) - Undergraduate psychology statistics course in R. Danielle Navarro.
@@ -162,27 +160,27 @@ Statistics and modelling
 - [Forecasting: Principles and Practice](https://otexts.com/fpp3/) - Time series forecasting. Rob J Hyndman and George Athanasopoulos.
 - [Exploratory Data Analysis with R](https://bookdown.org/rdpeng/exdata/) - Summarizing and plotting data before modelling it. Roger D. Peng.
 
-Data science courses in book form
+#### Data science courses in book form
 
-- [Introduction to Data Science](https://rafalab.github.io/dsbook/) - Class notes from the HarvardX Data Science series: probability, inference, regression, machine learning, plus Git, the shell and R Markdown. Rafael A. Irizarry.
+- [Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/) - Class notes from the HarvardX Data Science series: probability, inference, regression, machine learning, plus Git, the shell and R Markdown. Rafael A. Irizarry.
 - [Data Science in a Box](https://datasciencebox.org/index.html) - A full introductory course with slides and labs. Mine Çetinkaya-Rundel.
 - [Data Science in Education Using R](https://datascienceineducation.com/) - Ryan A. Estrellado, Emily A. Bovee, Jesse Mostipak, Joshua M. Rosenberg and Isabella C. Velásquez.
 - [Practical Data Science with R](https://www.manning.com/books/practical-data-science-with-r-second-edition) - The whole process of a data project, from planning to deployment (paid). Nina Zumel and John Mount.
 - [Practicals and exercises](http://www.columbia.edu/~cjd11/charles_dimaggio/DIRE/resources/R/practicalsBookNoAns.pdf) - Exercise set for working with data in R. Charles DiMaggio.
 
-Graphics
+#### Graphics
 
-- [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org/index.html) - The grammar behind ggplot2, with plenty of code. Hadley Wickham.
+- [ggplot2: Elegant Graphics for Data Analysis (3e)](https://ggplot2-book.org/) - The grammar behind ggplot2, with plenty of code. Hadley Wickham.
 - [R Graphics Cookbook](https://r-graphics.org/) - Winston Chang.
 
-Text, spatial and specialist topics
+#### Text, spatial and specialist topics
 
 - [Text Mining with R](https://www.tidytextmining.com/) - Julia Silge and David Robinson.
 - [Supervised Machine Learning for Text Analysis in R](https://smltar.com/) - Emil Hvitfeldt and Julia Silge.
-- [Geocomputation with R](https://geocompr.robinlovelace.net/) - Reading, mapping and modelling geographic data. Robin Lovelace, Jakub Nowosad and Jannes Muenchow.
+- [Geocomputation with R](https://r.geocompx.org/) - Reading, mapping and modelling geographic data. Robin Lovelace, Jakub Nowosad and Jannes Muenchow.
 - [JavaScript for R](https://book.javascript-for-r.com/) - Using JavaScript inside R projects. John Coene.
 
-Programming in depth
+#### Programming in depth
 
 - [Advanced R](https://adv-r.hadley.nz/) - How R works as a language. There are [exercise solutions](https://advanced-r-solutions.rbind.io/). Hadley Wickham.
 - [Efficient R Programming](https://csgillespie.github.io/efficientR/) - Making both your code and your workflow faster. Colin Gillespie and Robin Lovelace.
@@ -193,12 +191,12 @@ Programming in depth
 - [R language manuals](https://stat.ethz.ch/R-manual/R-patched/doc/html/) - The reference manuals from the R Core Team.
 - [Happy Git and GitHub for the useR](https://happygitwithr.com/) - Setting up Git with R and RStudio. Jenny Bryan and others.
 
-Shiny
+#### Shiny
 
 - [Mastering Shiny](https://mastering-shiny.org/) - [Exercise solutions](https://mastering-shiny-solutions.org/index.html). Hadley Wickham.
 - [Engineering Production-Grade Shiny Apps](https://engineering-shiny.org/) - Taking a Shiny app to production. Colin Fay, Sébastien Rochette, Vincent Guyader and Cervan Girard.
 
-For more, the [Big Book of R](https://www.bigbookofr.com/) indexes several hundred free R books.
+For more, the [Big Book of R](https://www.bigbookofr.com/) indexes several hundred R books, most of them free.
 
 ## Blogs
 
@@ -224,18 +222,13 @@ Reading alone won't teach you R. These give you problems to solve.
 - [TidyTuesday](https://github.com/rfordatascience/tidytuesday) - A new dataset every week to clean and plot. Looking at other people's code afterwards is half the value.
 - [swirl](https://swirlstats.com/) - Interactive lessons that run inside the R console.
 - [Exercism R track](https://exercism.org/tracks/r) - Small programming exercises with optional mentor feedback.
-- [R for Data Science Online Learning Community](https://www.rfordatasci.com/) - Study groups that read R for Data Science and other books together.
-
-## Podcasts
-
-- [Not So Standard Deviations](http://nssdeviations.com/) - Roger Peng and Hilary Parker on data science in academia and industry.
+- [Data Science Learning Community](https://dslc.io/) - Book clubs that read R for Data Science and other books together, chapter by chapter. Formerly the R4DS Online Learning Community.
 
 ## Video lectures
 
 - [David Robinson](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ) - Unscripted TidyTuesday analyses, start to finish. His [annotations](https://github.com/dgrtwo/data-screencasts/tree/master/screencast-annotations) index what each video covers.
 - [Julia Silge](https://www.youtube.com/channel/UCTTBgWyJl2HrrhQOOc710kA) - tidymodels walkthroughs: classification, imputation, PCA, resampling, text models.
 - [TidyX](https://www.youtube.com/channel/UCP8l94xtoemCH_GxByvTuFQ) - Hosts go through other people's TidyTuesday code line by line.
-- [David Jablonski](https://www.youtube.com/channel/UCzE7zgPikKvVUJPBKrndHMA) - UC Berkeley R Bootcamp: basics, data handling, programming, graphics, statistics.
 - [MarinStatsLectures](https://www.youtube.com/c/marinstatlectures/featured) - Descriptive statistics, ANOVA, bootstrapping, regression, probability distributions.
 - [StatQuest with Josh Starmer](https://www.youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) - Statistics and machine learning in R: PCA, random forests, ROC/AUC, ridge and lasso.
 - [R Programming 101](https://www.youtube.com/c/RProgramming101/featured) - Cleaning, manipulating and visualizing data, plus statistical tests.
